@@ -9,46 +9,44 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Poppins',sans-serif;background:#FDF6E9;color:#3a1a0a;text-align:center}
 .wrap{max-width:440px;margin:0 auto;background:#FFFEF7;border:2px solid #D4AF37;min-height:100vh;padding:14px 14px 30px;box-shadow:0 0 0 4px #FFFEF7,0 0 0 5px #E8C97A}
-/* ===== COVER - EXACT LIKE B&N PHOTO ===== */
-.cover{border:1.5px solid #C9A44A;border-radius:200px 200px 14px 14px;padding:34px 18px 28px;margin:6px 2px 20px;background:#FFFEF7;position:relative}
-.cover:before{content:"";position:absolute;inset:8px;border:1px solid #E8C97A;border-radius:192px 192px 10px 10px;pointer-events:none}
+/* ===== COVER - FULL SCREEN LIKE B&N ===== */
+#cover{position:fixed;inset:0;background:#FDF6E9;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px}
+.cover-box{width:100%;max-width:420px;background:#FFFEF7;border:1.5px solid #C9A44A;border-radius:200px 200px 14px 14px;padding:38px 18px 28px;position:relative}
+.cover-box:before{content:"";position:absolute;inset:8px;border:1px solid #E8C97A;border-radius:192px 192px 10px 10px;pointer-events:none}
 .orn{font-size:14px;letter-spacing:6px;color:#8A6A1F}
-.cover h1{font-family:'Cormorant Garamond',serif;font-size:92px;line-height:1;font-weight:600;color:#5C4210;margin:16px 0 0;letter-spacing:2px}
-.cover h1 span{font-family:'Great Vibes',cursive;font-size:68px;color:#8A6A1F;font-weight:400}
+.cover-box h1{font-family:'Cormorant Garamond',serif;font-size:96px;line-height:1;font-weight:600;color:#5C4210;margin:16px 0 0}
+.cover-box h1 span{font-family:'Great Vibes',cursive;font-size:68px;color:#8A6A1F;font-weight:400}
 .inv-title{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:4px;color:#5C4210;margin-top:18px;font-weight:600}
-.inv-sub{font-size:12px;letter-spacing:2px;color:#8A6A1F;margin-top:2px}
+.inv-sub{font-size:11px;letter-spacing:2px;color:#8A6A1F;margin-top:4px;line-height:1.5}
 .cover-line{width:60px;height:1px;background:#C9A44A;margin:18px auto}
-.cover-date{font-family:'Cormorant Garamond',serif;font-size:21px;color:#5C4210;font-weight:600;letter-spacing:1px}
+.cover-date{font-family:'Cormorant Garamond',serif;font-size:21px;color:#5C4210;font-weight:600}
 .cover-loc{font-size:13px;color:#8A6A1F;margin-top:6px}
 .cover-tag{font-family:'Great Vibes',cursive;font-size:26px;color:#8A6A1F;margin-top:14px}
-.click-text{font-size:12px;color:#8A6A1F;margin-top:22px;letter-spacing:.3px}
-.link-btn{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;border:1.5px solid #C9A44A;background:#FFF9E3;font-size:26px;text-decoration:none;margin-top:12px;color:#5C4210}
-/* ===== INSIDE ===== */
+.click-text{font-size:12px;color:#8A6A1F;margin-top:22px}
+.link-btn{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;border:1.5px solid #C9A44A;background:#FFF9E3;font-size:26px;cursor:pointer;margin-top:12px;color:#5C4210}
+/* ===== INVITATION ===== */
 .names{font-family:'Great Vibes',cursive;font-size:56px;line-height:.95;color:#8A6A1F;margin:18px 0 10px}
 .names span{font-size:42px}
 .divider{display:flex;align-items:center;gap:10px;color:#8A6A1F;font-size:14px;font-weight:600;letter-spacing:1px;margin:18px 0 12px;justify-content:center}
 .divider:before,.divider:after{content:"";height:1px;background:#D4AF37;flex:1}
 .date{color:#8B1A1A;font-weight:700;font-size:15px;line-height:1.6}
 .count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
-.cbox{border:1.5px solid #C9A44A;border-radius:6px;padding:14px 4px;background:#FFFEF7;position:relative}
-.cbox:before{content:"";position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:14px;height:8px;background:#8B1A1A;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.cbox{border:1.5px solid #C9A44A;border-radius:6px;padding:14px 4px;background:#FFFEF7}
 .cbox b{font-size:30px;color:#8B1A1A;font-weight:700;display:block;line-height:1}
-.cbox small{font-size:11px;color:#8B1A1A;letter-spacing:.5px}
+.cbox small{font-size:11px;color:#8B1A1A}
 .event{border:1.5px solid #C9A44A;border-radius:8px;padding:16px;display:flex;align-items:center;gap:14px;margin:12px 0;text-align:left;background:white}
 .event .icon{font-size:36px;width:52px;text-align:center;flex-shrink:0}
 .event h3{color:#8B1A1A;font-size:20px}
 .event p{font-size:14px;color:#333;margin-top:2px;line-height:1.5}
 .event .dot{margin-left:auto;color:#D4AF37}
-.fam{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:14px 0}
-.fam>div{padding:10px}
-.fam>div:first-child{border-right:1px solid #E8C97A}
-.fam h4{color:#8A6A1F;font-size:15px;font-weight:700}
-.fam p{font-size:13px;line-height:1.7;margin-top:6px;color:#333}
+.parent-card{border:1.5px solid #C9A44A;border-radius:12px;padding:18px;margin:12px 0;background:white;text-align:left}
+.parent-card h3{color:#8B1A1A;font-size:20px;text-align:center}
+.parent-card p{font-size:14px;line-height:1.9;color:#333;margin-top:8px;text-align:center}
+.parent-card b{color:#8A6A1F}
 .bless{border:1.5px solid #E8C97A;border-radius:12px;padding:18px;margin:12px 0;background:#FFF9E3}
 .bless h3{color:#8B1A1A;font-size:19px}
 .bless p{font-size:15px;line-height:1.9;color:#333;margin-top:10px;font-weight:600}
 .venue-sec{font-size:14px;line-height:1.7}
-.venue-sec b{color:#8A6A1F}
 .btn-row{display:flex;gap:10px;margin-top:18px}
 .btn{flex:1;padding:13px 8px;border-radius:25px;font-weight:700;font-size:14px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px}
 .btn-green{background:#1A8A4A;color:white}
@@ -61,10 +59,10 @@ body{font-family:'Poppins',sans-serif;background:#FDF6E9;color:#3a1a0a;text-alig
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <!-- ===== COVER ===== -->
-  <div class="cover">
+<!-- COVER -->
+<div id="cover">
+  <div class="cover-box">
     <div class="orn">✦　🌿　✦</div>
     <h1>M <span>&</span> R</h1>
     <div class="inv-title">WEDDING INVITATION</div>
@@ -74,35 +72,100 @@ body{font-family:'Poppins',sans-serif;background:#FDF6E9;color:#3a1a0a;text-alig
     <div class="cover-loc">Gorle Peta, Ranastalam, Srikakulam</div>
     <div class="cover-tag">Murali Krishna ❤️ Rama Devi</div>
     <div class="click-text">Click the below link for the invitation card</div>
-    <a class="link-btn" href="#invitation">🔗</a>
+    <button class="link-btn" onclick="openInvite()">🔗</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div style="font-size:36px">🙏 🕉️</div>
+  <div style="color:#8B1A1A;font-family:'Cormorant Garamond',serif;font-size:22px;margin-top:8px">Sri Ganeshaya Namah</div>
+  <p style="font-size:13px;color:#8A6A1F;margin-top:4px">With blessings of elders</p>
+
+  <div class="names">Murali Krishna<br><span>&</span><br>Rama Devi</div>
+  <p style="color:#555;font-size:14px">We warmly invite you to our wedding celebration</p>
+
+  <div class="divider">✦ 🌼 ✦</div>
+  <div class="date">26 February 2027 • 3:00 AM<br>Gorle Peta, Ranastalam, Srikakulam</div>
+
+  <div class="divider">Wedding Countdown</div>
+  <div class="count">
+    <div class="cbox"><b id="d">--</b><small>DAYS</small></div>
+    <div class="cbox"><b id="h">--</b><small>HOURS</small></div>
+    <div class="cbox"><b id="m">--</b><small>MINUTES</small></div>
+    <div class="cbox"><b id="s">--</b><small>SECONDS</small></div>
   </div>
 
-  <!-- ===== FULL INVITATION ===== -->
-  <div id="invitation">
-    <div style="font-size:36px">🙏 🕉️</div>
-    <div style="color:#8B1A1A;font-family:'Cormorant Garamond',serif;font-size:22px;margin-top:8px">Sri Ganeshaya Namah</div>
-    <p style="font-size:13px;color:#8A6A1F;margin-top:4px">With blessings of elders</p>
+  <div class="divider">🌼 Event Details</div>
+  <div class="event"><div class="icon">🌼</div><div><h3>Haldi</h3><p>24 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+  <div class="event"><div class="icon">🪔</div><div><h3>Reception</h3><p>25 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+  <div class="event"><div class="icon">🛕</div><div><h3>Muhurtham</h3><p>26 Feb 2027 • 3:00 AM • Gorle Peta, Ranastalam<br>Jeelakarra Bellam & Mangalsutra Dharanam</p></div><div class="dot">◆</div></div>
+  <div class="event"><div class="icon">🙏</div><div><h3>Sri Satyanarayana Swami Vratham</h3><p>26 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
 
-    <div class="names">Murali Krishna<br><span>&</span><br>Rama Devi</div>
-    <p style="color:#555;font-size:14px">We warmly invite you to our wedding celebration</p>
+  <div class="divider">Families</div>
 
-    <div class="divider">✦ 🌼 ✦</div>
-    <div class="date">26 February 2027 • 3:00 AM<br>Gorle Peta, Ranastalam, Srikakulam</div>
+  <!-- GROOM PARENTS - FULL CARD -->
+  <div class="parent-card">
+    <h3>🤵 Groom's Family</h3>
+    <p><b>Groom:</b> Murali Krishna<br>
+    <b>Father:</b> Late Sri Surya Narayana<br>
+    <b>Mother:</b> Smt. Chinna<br>
+    Gorle Peta, Ranastalam</p>
+  </div>
 
-    <div class="divider">Wedding Countdown</div>
-    <div class="count">
-      <div class="cbox"><b id="d">00</b><small>DAYS</small></div>
-      <div class="cbox"><b id="h">00</b><small>HOURS</small></div>
-      <div class="cbox"><b id="m">00</b><small>MINUTES</small></div>
-      <div class="cbox"><b id="s">00</b><small>SECONDS</small></div>
-    </div>
+  <!-- BRIDE PARENTS - FULL CARD - NOT MISSING NOW -->
+  <div class="parent-card">
+    <h3>👰 Bride's Family</h3>
+    <p><b>Bride:</b> Rama Devi<br>
+    <b>Father:</b> Sri Swami Naidu<br>
+    <b>Mother:</b> Smt. Jayalakshmi<br>
+    Gorle Peta, Ranastalam</p>
+  </div>
 
-    <div class="divider">🌼 Event Details</div>
-    <div class="event"><div class="icon">🌼</div><div><h3>Haldi</h3><p>24 Feb • Gorle Peta</p></div><div class="dot">◆</div></div>
-    <div class="event"><div class="icon">🪔</div><div><h3>Reception</h3><p>25 Feb • Gorle Peta</p></div><div class="dot">◆</div></div>
-    <div class="event"><div class="icon">🛕</div><div><h3>Muhurtham</h3><p>26 Feb • 3:00 AM • Gorle Peta, Ranastalam</p></div><div class="dot">◆</div></div>
-    <div class="event"><div class="icon">🙏</div><div><h3>Sri Satyanarayana Swami Vratham</h3><p>26 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+  <div class="divider">With Blessings Of</div>
+  <div class="bless">
+    <h3>🙏 Bandhu Mitrula Abhinandanalatho 🙏</h3>
+    <p>Gorle Appala Naidu<br>Gorle Lakshmu Naidu<br>Chinna Ramu Naidu<br>Mahanti Taviti Naidu<br>& Sreyobhilashulu</p>
+  </div>
 
-    <div class="divider">Families</div>
-    <div class="fam">
-      <div><h4>Groom's Family</h4><p><b>Son of</b><br>Late Sri Surya Narayana<br>& Smt. Chinna
+  <div class="divider">Venue</div>
+  <div class="venue-sec">📍 <b>Gorle Peta, Krishnapuram, Ranastalam</b><br>Srikakulam District, Andhra Pradesh<br><a href="https://www.google.com/maps/search/?api=1&query=Gorle+Peta+Krishnapuram+Ranastalam+Andhra+Pradesh" target="_blank" style="color:#8B1A1A;font-weight:700">Open in Google Maps →</a></div>
+
+  <div class="card">
+    <h3>RSVP & Contact</h3>
+    <p>
+      <a href="tel:+919441382846">📞 Pedda Bavagaru: 94413 82846</a><br>
+      <a href="tel:+918886939456">📞 Bavagaru: 88869 39456</a><br>
+      <a href="tel:+918466026335">📞 Brother: 84660 26335</a><br>
+      Please confirm your presence.
+    </p>
+  </div>
+
+  <div class="btn-row">
+    <a class="btn btn-green" href="https://wa.me/919441382846?text=Hi%2C%20I%20will%20attend%20Murali%20%26%20Rama%20wedding">💬 RSVP on WhatsApp</a>
+    <a class="btn btn-white" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Murali+Krishna+%26+Rama+Devi+Wedding&dates=20270225T213000Z/20270226T013000Z&details=Muhurtham+at+Gorle+Peta+Ranastalam&location=Gorle+Peta+Krishnapuram+Ranastalam" target="_blank">📅 Add to Calendar</a>
+  </div>
+
+  <div class="footer">🕉️ Sri Ganeshaya Namah 🙏<br>Murali Krishna ❤️ Rama Devi • 26 • 02 • 2027</div>
+</div>
+
+<script>
+function openInvite(){
+  document.getElementById("cover").style.display="none";
+  window.scrollTo(0,0);
+}
+function updateCountdown(){
+  var target=new Date("2027-02-26T03:00:00+05:30").getTime();
+  var diff=target-new Date().getTime();
+  if(diff<0) diff=0;
+  document.getElementById("d").innerText=String(Math.floor(diff/(1000*60*60*24))).padStart(2,'0');
+  document.getElementById("h").innerText=String(Math.floor((diff%(1000*60*60*24))/(1000*60*60))).padStart(2,'0');
+  document.getElementById("m").innerText=String(Math.floor((diff%(1000*60*60))/(1000*60))).padStart(2,'0');
+  document.getElementById("s").innerText=String(Math.floor((diff%(1000*60))/1000)).padStart(2,'0');
+}
+document.addEventListener("DOMContentLoaded",function(){
+  updateCountdown();
+  setInterval(updateCountdown,1000);
+});
+</script>
+</body>
+</html>
