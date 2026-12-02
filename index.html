@@ -40,4 +40,93 @@ body{font-family:'Poppins',sans-serif;background:#FFF3D6;color:#3a1a0a;text-alig
 .link-btn{display:flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;border:3px solid #B9973F;background:#FFF9E3;font-size:36px;position:relative;z-index:10;animation:pulseRing 1.6s infinite;pointer-events:none}
 .hand{position:absolute;bottom:2px;right:2px;font-size:22px;animation:clickHand .9s infinite;pointer-events:none}
 .petal{position:absolute;top:-20px;animation:petalFall linear infinite;pointer-events:none;z-index:0}
-.spark{position:absolute;color:#
+.spark{position:absolute;color:#D4AF37;font-size:14px;animation:sparkle 1.8s infinite;pointer-events:none}
+.names{font-family:'Great Vibes',cursive;font-size:58px;line-height:.95;color:#8A6A1F;margin:18px 0 10px}
+.names span{font-size:42px}
+.divider{display:flex;align-items:center;gap:10px;color:#8A6A1F;font-size:14px;font-weight:600;letter-spacing:1px;margin:18px 0 12px;justify-content:center}
+.divider:before,.divider:after{content:"";height:1px;background:#D4AF37;flex:1}
+.date{color:#8B1A1A;font-weight:700;font-size:15px;line-height:1.6}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.cbox{border:1.5px solid #C9A44A;border-radius:6px;padding:14px 4px;background:#FFFEF7;animation:floatY 3s infinite}
+.cbox b{font-size:30px;color:#8B1A1A;font-weight:700;display:block;line-height:1}
+.cbox small{font-size:11px;color:#8B1A1A}
+.event{border:1.5px solid #C9A44A;border-radius:8px;padding:16px;display:flex;align-items:center;gap:14px;margin:12px 0;text-align:left;background:white}
+.event .icon{font-size:36px;width:52px;text-align:center}
+.event h3{color:#8B1A1A;font-size:20px}
+.event p{font-size:14px;color:#333;margin-top:2px;line-height:1.5}
+.event .dot{margin-left:auto;color:#D4AF37}
+.parent-card{border:1.5px solid #C9A44A;border-radius:12px;padding:18px;margin:12px 0;background:white}
+.parent-card h3{color:#8B1A1A;font-size:20px}
+.parent-card p{font-size:14px;line-height:1.9;color:#333;margin-top:8px}
+.parent-card b{color:#8A6A1F}
+.venue-sec{font-size:14px;line-height:1.7}
+.btn-row{display:flex;gap:10px;margin-top:18px}
+.btn{flex:1;padding:13px 8px;border-radius:25px;font-weight:700;font-size:14px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px}
+.btn-green{background:#1A8A4A;color:white}
+.btn-white{background:white;color:#8A6A1F;border:1.5px solid #C9A44A}
+.card{border:1.5px solid #E8C97A;border-radius:10px;padding:16px;margin:12px 0;text-align:left;background:white}
+.card h3{color:#8B1A1A}
+.card p{font-size:14px;line-height:1.9;color:#555;margin-top:6px}
+.card a{color:#8B1A1A;font-weight:700;text-decoration:none}
+.footer{margin-top:20px;font-size:12px;color:#8A6A1F;line-height:1.7}
+.heart{display:inline-block;animation:heartBeat 1.4s infinite}
+</style>
+</head>
+<body>
+
+<input type="checkbox" id="openSeal">
+<label for="openSeal" id="cover">
+  <span class="spark" style="top:12%;left:12%">✦</span><span class="spark" style="top:20%;right:14%">✦</span>
+  <div class="cover-frame">
+    <div class="orn-top">✦&nbsp;❋&nbsp;🌿&nbsp;❋&nbsp;✦</div>
+    <h1>M <span>&</span> R</h1>
+    <div class="inv-title">WEDDING&nbsp; INVITATION</div>
+    <div class="inv-sub">A CELEBRATION OF LOVE, LAUGHTER & FOREVER</div>
+    <div class="gold-line">◆</div>
+    <div class="cover-date">26 . 02 . 2027 &nbsp;•&nbsp; 3:00 AM</div>
+    <div class="cover-loc">Gorle Peta, Ranastalam, Srikakulam</div>
+    <div class="cover-tag">Murali Krishna <span class="heart">❤️</span> Rama Devi</div>
+    <div class="click-text">Click the below link for the invitation card</div>
+    <div class="link-wrap"><span class="link-btn">🔗<span class="hand">👆</span></span></div>
+    <div style="font-size:11px;color:#8A6A1F;margin-top:10px">Tap anywhere to open</div>
+  </div>
+</label>
+
+<div class="wrap" id="invitation">
+  <div style="font-size:36px">🙏 🕉️</div>
+  <div style="color:#8B1A1A;font-family:'Cormorant Garamond',serif;font-size:22px;margin-top:8px">Sri Ganeshaya Namah</div>
+  <p style="font-size:13px;color:#8A6A1F;margin-top:4px">With blessings of elders</p>
+  <div class="names">Murali Krishna<br><span>&</span><br>Rama Devi</div>
+  <p style="color:#555;font-size:14px">We warmly invite you to our wedding celebration</p>
+  <div class="divider">✦ 🌼 ✦</div>
+  <div class="date">26 February 2027 • 3:00 AM<br>Gorle Peta, Ranastalam, Srikakulam</div>
+  <div class="divider">Wedding Countdown</div>
+  <div class="count"><div class="cbox"><b id="d">--</b><small>DAYS</small></div><div class="cbox"><b id="h">--</b><small>HOURS</small></div><div class="cbox"><b id="m">--</b><small>MINUTES</small></div><div class="cbox"><b id="s">--</b><small>SECONDS</small></div></div>
+  <div class="divider">🌼 Event Details</div>
+  <div class="event"><div class="icon">🌼</div><div><h3>Haldi</h3><p>24 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+  <div class="event"><div class="icon">🪔</div><div><h3>Reception</h3><p>25 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+  <div class="event"><div class="icon">🛕</div><div><h3>Muhurtham</h3><p>26 Feb 2027 • 3:00 AM • Gorle Peta, Ranastalam</p></div><div class="dot">◆</div></div>
+  <div class="event"><div class="icon">🙏</div><div><h3>Sri Satyanarayana Swami Vratham</h3><p>26 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+  <div class="divider">Families</div>
+  <div class="parent-card"><h3>🤵 Groom's Family</h3><p><b>Groom:</b> Murali Krishna<br><b>Father:</b> Late Sri Surya Narayana<br><b>Mother:</b> Smt. Chinna<br>Gorle Peta, Ranastalam</p></div>
+  <div class="parent-card"><h3>👰 Bride's Family</h3><p><b>Bride:</b> Rama Devi<br><b>Father:</b> Sri Swami Naidu<br><b>Mother:</b> Smt. Jayalakshmi<br>Gorle Peta, Ranastalam</p></div>
+  <div class="divider">Venue</div>
+  <div class="venue-sec">📍 <b>Gorle Peta, Krishnapuram, Ranastalam</b><br>Srikakulam District, Andhra Pradesh<br><a href="https://www.google.com/maps/search/?api=1&query=Gorle+Peta+Krishnapuram+Ranastalam+Andhra+Pradesh" target="_blank" style="color:#8B1A1A;font-weight:700">Open in Google Maps →</a></div>
+  <div class="card"><h3>RSVP & Contact</h3><p><a href="tel:+919441382846">📞 Pedda Bavagaru: 94413 82846</a><br><a href="tel:+918886939456">📞 Bavagaru: 88869 39456</a><br><a href="tel:+918466026335">📞 Brother: 84660 26335</a><br>Please confirm your presence.</p></div>
+  <div class="btn-row"><a class="btn btn-green" href="https://wa.me/919441382846?text=Hi%2C%20I%20will%20attend%20Murali%20%26%20Rama%20wedding">💬 RSVP on WhatsApp</a><a class="btn btn-white" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Murali+Krishna+%26+Rama+Devi+Wedding&dates=20270225T213000Z/20270226T013000Z&details=Muhurtham+at+Gorle+Peta+Ranastalam&location=Gorle+Peta+Krishnapuram+Ranastalam" target="_blank">📅 Add to Calendar</a></div>
+  <div class="footer">🕉️ Sri Ganeshaya Namah 🙏<br>Murali Krishna ❤️ Rama Devi • 26 • 02 • 2027</div>
+</div>
+
+<script>
+function updateCountdown(){
+  var target=new Date("2027-02-26T03:00:00+05:30").getTime();
+  var diff=target-new Date().getTime(); if(diff<0) diff=0;
+  document.getElementById("d").innerText=String(Math.floor(diff/86400000)).padStart(2,'0');
+  document.getElementById("h").innerText=String(Math.floor(diff%86400000/3600000)).padStart(2,'0');
+  document.getElementById("m").innerText=String(Math.floor(diff%3600000/60000)).padStart(2,'0');
+  document.getElementById("s").innerText=String(Math.floor(diff%60000/1000)).padStart(2,'0');
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+</script>
+</body>
+</html>
