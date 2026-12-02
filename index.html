@@ -3,75 +3,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>M & R | Wedding Invitation</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<title>M & R - Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#f9f1dc;font-family:'Jost',sans-serif;color:#4a2c14;text-align:center}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:radial-gradient(circle,#fff8e6 0%,#f9eecb 100%)}
-.frame{border:2px solid #c9a24b;outline:1px solid #c9a24b;outline-offset:8px;padding:40px 20px;max-width:520px;width:100%;background:#fffdf5}
-.monogram{font-family:'Cormorant Garamond',serif;font-size:90px;line-height:1;color:#4a2c14}
-.monogram span{font-size:50px}
-.sub{letter-spacing:8px;font-size:14px;margin:15px 0}
-.divider{width:200px;height:1px;background:#c9a24b;margin:20px auto;position:relative}
-.divider:after{content:"◆";position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#fffdf5;padding:0 10px;color:#c9a24b}
-.names{font-family:'Great Vibes',cursive;font-size:52px;line-height:1.1}
-.names small{font-family:'Jost',sans-serif;font-size:16px;letter-spacing:3px;display:block}
-.details{margin-top:20px;font-size:16px;line-height:1.8}
-.date-box{background:#4a2c14;color:#f9eecb;display:inline-block;padding:12px 25px;border-radius:30px;margin:20px 0;font-size:18px;letter-spacing:1px}
-.btn{display:inline-block;background:#c9a24b;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;margin:10px;font-weight:500}
-.card{max-width:520px;margin:20px auto;background:#fff;padding:30px;border:1px solid #e8d5a3;border-radius:15px}
-h2{font-family:'Cormorant Garamond',serif;font-size:30px;margin-bottom:10px}
-.count{display:flex;justify-content:center;gap:10px;margin-top:15px}
-.count div{background:#f9eecb;padding:12px;border-radius:10px;min-width:65px}
-.count b{font-size:22px;display:block}
-.footer{padding:30px;font-size:14px;opacity:.8}
+body{font-family:'Poppins',sans-serif;background:#FDF6E9;color:#3a1a0a;text-align:center}
+.wrap{max-width:440px;margin:0 auto;background:#FFFEF7;border:2px solid #D4AF37;min-height:100vh;padding:14px 14px 30px;box-shadow:0 0 0 4px #FFFEF7,0 0 0 5px #E8C97A}
+/* ===== COVER - EXACT LIKE B&N PHOTO ===== */
+.cover{border:1.5px solid #C9A44A;border-radius:200px 200px 14px 14px;padding:34px 18px 28px;margin:6px 2px 20px;background:#FFFEF7;position:relative}
+.cover:before{content:"";position:absolute;inset:8px;border:1px solid #E8C97A;border-radius:192px 192px 10px 10px;pointer-events:none}
+.orn{font-size:14px;letter-spacing:6px;color:#8A6A1F}
+.cover h1{font-family:'Cormorant Garamond',serif;font-size:92px;line-height:1;font-weight:600;color:#5C4210;margin:16px 0 0;letter-spacing:2px}
+.cover h1 span{font-family:'Great Vibes',cursive;font-size:68px;color:#8A6A1F;font-weight:400}
+.inv-title{font-family:'Cormorant Garamond',serif;font-size:26px;letter-spacing:4px;color:#5C4210;margin-top:18px;font-weight:600}
+.inv-sub{font-size:12px;letter-spacing:2px;color:#8A6A1F;margin-top:2px}
+.cover-line{width:60px;height:1px;background:#C9A44A;margin:18px auto}
+.cover-date{font-family:'Cormorant Garamond',serif;font-size:21px;color:#5C4210;font-weight:600;letter-spacing:1px}
+.cover-loc{font-size:13px;color:#8A6A1F;margin-top:6px}
+.cover-tag{font-family:'Great Vibes',cursive;font-size:26px;color:#8A6A1F;margin-top:14px}
+.click-text{font-size:12px;color:#8A6A1F;margin-top:22px;letter-spacing:.3px}
+.link-btn{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:50%;border:1.5px solid #C9A44A;background:#FFF9E3;font-size:26px;text-decoration:none;margin-top:12px;color:#5C4210}
+/* ===== INSIDE ===== */
+.names{font-family:'Great Vibes',cursive;font-size:56px;line-height:.95;color:#8A6A1F;margin:18px 0 10px}
+.names span{font-size:42px}
+.divider{display:flex;align-items:center;gap:10px;color:#8A6A1F;font-size:14px;font-weight:600;letter-spacing:1px;margin:18px 0 12px;justify-content:center}
+.divider:before,.divider:after{content:"";height:1px;background:#D4AF37;flex:1}
+.date{color:#8B1A1A;font-weight:700;font-size:15px;line-height:1.6}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.cbox{border:1.5px solid #C9A44A;border-radius:6px;padding:14px 4px;background:#FFFEF7;position:relative}
+.cbox:before{content:"";position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:14px;height:8px;background:#8B1A1A;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.cbox b{font-size:30px;color:#8B1A1A;font-weight:700;display:block;line-height:1}
+.cbox small{font-size:11px;color:#8B1A1A;letter-spacing:.5px}
+.event{border:1.5px solid #C9A44A;border-radius:8px;padding:16px;display:flex;align-items:center;gap:14px;margin:12px 0;text-align:left;background:white}
+.event .icon{font-size:36px;width:52px;text-align:center;flex-shrink:0}
+.event h3{color:#8B1A1A;font-size:20px}
+.event p{font-size:14px;color:#333;margin-top:2px;line-height:1.5}
+.event .dot{margin-left:auto;color:#D4AF37}
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:14px 0}
+.fam>div{padding:10px}
+.fam>div:first-child{border-right:1px solid #E8C97A}
+.fam h4{color:#8A6A1F;font-size:15px;font-weight:700}
+.fam p{font-size:13px;line-height:1.7;margin-top:6px;color:#333}
+.bless{border:1.5px solid #E8C97A;border-radius:12px;padding:18px;margin:12px 0;background:#FFF9E3}
+.bless h3{color:#8B1A1A;font-size:19px}
+.bless p{font-size:15px;line-height:1.9;color:#333;margin-top:10px;font-weight:600}
+.venue-sec{font-size:14px;line-height:1.7}
+.venue-sec b{color:#8A6A1F}
+.btn-row{display:flex;gap:10px;margin-top:18px}
+.btn{flex:1;padding:13px 8px;border-radius:25px;font-weight:700;font-size:14px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px}
+.btn-green{background:#1A8A4A;color:white}
+.btn-white{background:white;color:#8A6A1F;border:1.5px solid #C9A44A}
+.card{border:1.5px solid #E8C97A;border-radius:10px;padding:16px;margin:12px 0;text-align:left;background:white}
+.card h3{color:#8B1A1A}
+.card p{font-size:14px;line-height:1.9;color:#555;margin-top:6px}
+.card a{color:#8B1A1A;font-weight:700;text-decoration:none}
+.footer{margin-top:20px;font-size:12px;color:#8A6A1F;line-height:1.7}
 </style>
 </head>
 <body>
-<div class="hero">
-  <div class="frame">
-    <div class="monogram">M <span>&</span> R</div>
-    <div class="sub">WEDDING INVITATION</div>
-    <div class="divider"></div>
-    <p>With the blessings of our elders</p>
-    <div class="names" style="margin-top:20px">Murali Krishna<br><small>WEDS</small>Rama Devi</div>
-    <div class="details">
-      <b>Murali Krishna</b><br>S/o Late Gorle Suryanarayana & Chinna<br><br>
-      <b>Rama Devi</b><br>D/o Kalisetti Swami Naidu & Jaylaxmi
-    </div>
-    <div class="date-box">25th February 2027, Thursday</div>
-    <p><b>Venue:</b><br>Gorlepeta Village, Ranastalam</p>
-    <br>
-    <a class="btn" href="https://maps.google.com/?q=Gorlepeta+Ranastalam" target="_blank">📍 View Location</a>
+<div class="wrap">
+
+  <!-- ===== COVER ===== -->
+  <div class="cover">
+    <div class="orn">✦　🌿　✦</div>
+    <h1>M <span>&</span> R</h1>
+    <div class="inv-title">WEDDING INVITATION</div>
+    <div class="inv-sub">A CELEBRATION OF LOVE, LAUGHTER & FOREVER</div>
+    <div class="cover-line"></div>
+    <div class="cover-date">26 . 02 . 2027 &nbsp;•&nbsp; 3:00 AM</div>
+    <div class="cover-loc">Gorle Peta, Ranastalam, Srikakulam</div>
+    <div class="cover-tag">Murali Krishna ❤️ Rama Devi</div>
+    <div class="click-text">Click the below link for the invitation card</div>
+    <a class="link-btn" href="#invitation">🔗</a>
   </div>
-</div>
-<div class="card">
-  <h2>Countdown to Our Day</h2>
-  <div class="count" id="count"></div>
-</div>
-<div class="card">
-  <h2>Our Story</h2>
-  <p>Two families, one destiny. We are delighted to invite you to celebrate our wedding and bless our new beginning.</p>
-  <p style="margin-top:15px;font-family:'Great Vibes',cursive;font-size:30px">Murali & Rama</p>
-</div>
-<div class="card">
-  <h2>Events</h2>
-  <p><b>Wedding</b><br>25th Feb 2027, Thursday<br>Gorlepeta Village, Ranastalam</p>
-</div>
-<div class="footer">Hi! ❤️ Please do come and be a part of my special day.<br>Looking forward to seeing you!</div>
-<script>
-const target = new Date("2027-02-25T00:00:00").getTime();
-function update(){
-  const now = new Date().getTime();
-  const diff = target - now;
-  const d = Math.floor(diff/(1000*60*60*24));
-  const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
-  const m = Math.floor((diff%(1000*60*60))/(1000*60));
-  const s = Math.floor((diff%(1000*60))/1000);
-  document.getElementById("count").innerHTML = `<div><b>${d}</b>Days</div><div><b>${h}</b>Hours</div><div><b>${m}</b>Mins</div><div><b>${s}</b>Secs</div>`;
-}
-setInterval(update,1000); update();
-</script>
-</body>
-</html>
+
+  <!-- ===== FULL INVITATION ===== -->
+  <div id="invitation">
+    <div style="font-size:36px">🙏 🕉️</div>
+    <div style="color:#8B1A1A;font-family:'Cormorant Garamond',serif;font-size:22px;margin-top:8px">Sri Ganeshaya Namah</div>
+    <p style="font-size:13px;color:#8A6A1F;margin-top:4px">With blessings of elders</p>
+
+    <div class="names">Murali Krishna<br><span>&</span><br>Rama Devi</div>
+    <p style="color:#555;font-size:14px">We warmly invite you to our wedding celebration</p>
+
+    <div class="divider">✦ 🌼 ✦</div>
+    <div class="date">26 February 2027 • 3:00 AM<br>Gorle Peta, Ranastalam, Srikakulam</div>
+
+    <div class="divider">Wedding Countdown</div>
+    <div class="count">
+      <div class="cbox"><b id="d">00</b><small>DAYS</small></div>
+      <div class="cbox"><b id="h">00</b><small>HOURS</small></div>
+      <div class="cbox"><b id="m">00</b><small>MINUTES</small></div>
+      <div class="cbox"><b id="s">00</b><small>SECONDS</small></div>
+    </div>
+
+    <div class="divider">🌼 Event Details</div>
+    <div class="event"><div class="icon">🌼</div><div><h3>Haldi</h3><p>24 Feb • Gorle Peta</p></div><div class="dot">◆</div></div>
+    <div class="event"><div class="icon">🪔</div><div><h3>Reception</h3><p>25 Feb • Gorle Peta</p></div><div class="dot">◆</div></div>
+    <div class="event"><div class="icon">🛕</div><div><h3>Muhurtham</h3><p>26 Feb • 3:00 AM • Gorle Peta, Ranastalam</p></div><div class="dot">◆</div></div>
+    <div class="event"><div class="icon">🙏</div><div><h3>Sri Satyanarayana Swami Vratham</h3><p>26 Feb 2027 • Gorle Peta</p></div><div class="dot">◆</div></div>
+
+    <div class="divider">Families</div>
+    <div class="fam">
+      <div><h4>Groom's Family</h4><p><b>Son of</b><br>Late Sri Surya Narayana<br>& Smt. Chinna
